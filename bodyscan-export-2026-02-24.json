@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "scans": [
+    {
+      "id": "14c6f481-619b-4eb9-b0f2-46fb75638e1c",
+      "createdAt": "2026-02-24T19:06:42.065Z",
+      "updatedAt": "2026-02-24T19:12:59.138Z",
+      "label": "Feb checkin",
+      "observations": [
+        {
+          "systemId": "general-health",
+          "notes": "Overall good ",
+          "status": "good"
+        },
+        {
+          "systemId": "cardiovascular",
+          "notes": "",
+          "status": "good"
+        },
+        {
+          "systemId": "respiratory",
+          "notes": "",
+          "status": "good"
+        },
+        {
+          "systemId": "gastrointestinal",
+          "notes": "Constipation, it's chronic now, > 1 year, mainly noticed that a vegan diet helps, I do drink 2-3 cups of coffee. ",
+          "status": "needs-attention"
+        },
+        {
+          "systemId": "musculoskeletal",
+          "notes": "Shoulders some movements like placing arm back over head. Knees slightly painful while running at start then gets better. ",
+          "status": "concern"
+        },
+        {
+          "systemId": "nervous-system",
+          "notes": "I did forget a line from a sura I memorized but remembered it next day. ",
+          "status": null
+        },
+        {
+          "systemId": "skin",
+          "notes": "Yes after a hot shower I get eczema on my face and disappears after a couple of hours. ",
+          "status": "concern"
+        },
+        {
+          "systemId": "eyes",
+          "notes": "A little dryness when going to bed. ",
+          "status": null
+        },
+        {
+          "systemId": "ears-nose-throat",
+          "notes": "",
+          "status": "good"
+        },
+        {
+          "systemId": "dental",
+          "notes": "Yes the molar next to the crown is getting sensitive noticed it while eating salad that had a bit of vinegar. ",
+          "status": "concern"
+        },
+        {
+          "systemId": "reproductive",
+          "notes": "",
+          "status": null
+        },
+        {
+          "systemId": "endocrine",
+          "notes": "HBA1C is 6, overall time in range is gone down from 70s 80s to now 60s ",
+          "status": null
+        }
+      ]
+    }
+  ],
+  "exportedAt": "2026-02-24T19:13:21.152Z"
+}

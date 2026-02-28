@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(which node:*)",
+      "Bash(brew install:*)",
+      "Bash(node:*)",
+      "Bash(npm run:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(ls -la /Users/yasserghazi/Documents/bodyscan/.gitignore /Users/yasserghazi/Documents/bodyscan/.env*)",
+      "Bash(git -C /Users/yasserghazi/Documents/bodyscan ls-files --others --ignored --exclude-standard)",
+      "Bash(npm install -D vite-plugin-pwa)",
+      "Bash(npx --yes sharp-cli --version)",
+      "Bash(npx --yes sharp-cli -i /tmp/icon-180.svg -o public/apple-touch-icon.png --width 180 --height 180)",
+      "Bash(npx --yes sharp-cli --help)",
+      "Bash(npx --yes sharp-cli -i /tmp/icon-180.svg -o /Users/yasserghazi/Documents/bodyscan/public/apple-touch-icon.png resize 180 180)",
+      "Bash(npx --yes sharp-cli -i /tmp/icon-192.svg -o /Users/yasserghazi/Documents/bodyscan/public/icon-192.png resize 192 192)",
+      "Bash(npx --yes sharp-cli -i /tmp/icon-512.svg -o /Users/yasserghazi/Documents/bodyscan/public/icon-512.png resize 512 512)",
+      "Bash(ls -la /Users/yasserghazi/Documents/bodyscan/public/*.png)",
+      "Bash(git init -b main)",
+      "Bash(git add .claude .github .gitignore CLAUDE.md PRD.md action-plan-2026-02-24.md bodyscan-export-2026-02-24.json eslint.config.js health_tracker.csv index.html package-lock.json package.json public src tsconfig.app.json tsconfig.json tsconfig.node.json vite.config.ts)"
+    ]
+  }
+}
